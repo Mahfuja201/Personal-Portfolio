@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Agricultural Hub</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+        <link rel="stylesheet" href="css/style.css">
+
+    </head>
+    <body>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        <script src="JS/script.js"></script>
+
+        <!-- navbar starts here -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary py-0 ">
+            <div class="container-fluid bg-success">
+                <a class="navbar-brand" href="homepage.html">
+                    <div
+                        class="d-flex align-items-center  fw-bolder text-truncate">
+                        <img src="image/download.png"
+                            class="rounded-circle  ">
+                        <p>Agriculural Hub</p>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse "
+                    id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="homepage.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold"
+                                href="Farming_guide.html">Farming Guidence</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold"
+                                href="Pest_control.html">Pest Control</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold"
+                                href="Crop_details.html">Crop Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold"
+                                href="Contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+        <!-- navbar ends here -->
+        <!-- page title starts here -->
+
+        <div class="position-relative">
+            <div>
+                <img
+                    src="image/contact.png"
+                    class="img-fluid  w-100" alt>
+            </div>
+            <h1
+                class="  text-primary position-absolute top-50 start-50 translate-middle "><span
+                    class=" border-bottom border-5 border-primary text text-uppercase ">
+                    Contact Me
+                </span>
+
+            </h1>
+        </div>
+        <!-- page title end here -->
+        <!-- contact and form starts here -->
+
+        <div class="container">
+            <div class="row">
+                <div class="col-5">
+                    <h1 class="text-center  my-3  text-primary"><span
+                            class=" border-bottom border-5 border-primary">
+                            Direct Contact
+                        </span></h1>
+                    <p class="mx-2"><b>Address:</b>kakrail Mor</p>
+                    <p class="mx-2"><b>Email:</b>sabiha.prionty@gmail.com</p>
+                    <p class="mx-2"><b>Phone Number:</b>013434352</p>
+                    <div class="container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3652.2572185409945!2d90.4072168!3d23.7382053!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8f34e1b4125%3A0xe4152e17fe94609d!2sKakrail%2C%20Dhaka%201205!5e0!3m2!1sen!2sbd!4v1777733409475!5m2!1sen!2sbd"
+                            allowfullscreen loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                </div>
+                <div class="col-7">
+                    <h1 class="text-center  my-3  text-primary"><span
+                            class=" border-bottom border-5 border-primary">
+                            Send Us Message
+                        </span></h1>
+
+                    <form action method="get"
+                        onsubmit="alert('Submitted Successfully.')">
+                        <div class="mb-3">
+                            <label for="fName"
+                                class="form-label">First Name </label>
+                            <input type="text" class="form-control"
+                                id="fName" name="fname"
+                                placeholder="First Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="lName"
+                                class="form-label">Last Name </label>
+                            <input type="text" class="form-control"
+                                id="lName" name="lname"
+                                placeholder="Last Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" id="email" name="email"
+                                class="form-control" placeholder="Email Address"
+                                aria-label="Email Address" required>
+                        </div>
+                        <div class="mb-3">
+                            <input inputmode="numeric" pattern="[0-9]{11}"
+                                name="phone" id="phone" class="form-control"
+                                placeholder="Phone Number"
+                                aria-label="Phone Number" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" id="address" name="address"
+                                class="form-control" placeholder="Address"
+                                aria-label="Address" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" name="message"
+                                id="message" rows="3" placeholder="Message here"
+                                aria-label="Message" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <button type="submit"
+                                class="btn btn-info">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- contact and form end here -->
+        <!-- footer starts here -->
+        <footer class="bg-success container-fluid mt-5"> <p
+                class="text-center py-4 fw-bold">&copy copyright
+                restricted!!!</p></footer>
+        <!-- footer ends here -->
+
+    </body>
+</html>

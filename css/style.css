@@ -1,0 +1,107 @@
+.nav-item {
+    margin-left: 50px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    transition: .8s ease;
+}
+
+.nav-item:hover {
+    background-color: blue;
+
+}
+
+.nav-item:hover a {
+    color: aliceblue;
+}
+
+.nav-item a {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.text_justify {
+    text-align: justify;
+}
+
+.progress {
+    margin-bottom: 10px;
+    height: 30px;
+}
+
+.skil_1 {
+    width: 95%;
+
+}
+
+.skil_2 {
+    width: 80%;
+}
+
+.skil_3 {
+    width: 70%;
+}
+
+.skil_4 {
+    width: 45%;
+}
+
+.progress-bar {
+    font-size: 20px;
+}
+
+.card {
+    height: 100%;
+}
+
+.bi-filetype-html {
+    transition: .5s ease;
+    color: rgb(199, 123, 41);
+}
+
+.card-hover:hover .bi-filetype-html {
+    background-color: rgb(223, 175, 123);
+    color: rgba(202, 88, 50, 0.549);
+
+}
+
+.d-flex a {
+    text-decoration: none;
+    margin-top: 6px;
+
+}
+
+.card-hover {
+    transition: .5s ease;
+    background-color: bisque;
+}
+
+.card-hover:hover .bi-box-arrow-in-right {
+
+    transform: translateX(5px);
+}
+
+.card-hover:hover {
+    box-shadow: 10px 10px 10px rgb(106, 181, 241);
+}
+
+.card-hover:hover .bi-filetype-py {
+    background-color: rgb(223, 175, 123);
+    color: rgba(202, 88, 50, 0.549);
+}
+
+.card-hover:hover .bi-filetype-java {
+    background-color: rgb(223, 175, 123);
+    color: rgba(221, 120, 120, 0.858);
+}
+
+.bi-filetype-py {
+    transition: .5s ease;
+    color: rgb(199, 123, 41);
+}
+.bi-filetype-java {
+    transition: .5s ease;
+    color: rgb(199, 123, 41);
+}
+.pfp{
+    height: 350px;
+}

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Personal Portfolio</title>
+
+        <!-- Bootstrap CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    </head>
+
+    <body>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg bg-primary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="image/logo.webp"
+                        class="w-25 rounded-circle bg-white" alt="Logo">
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link"
+                                href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="service.html">Service</a></li>
+                        <li class="nav-item"><a class="nav-link active"
+                                href="Portfolio.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Header -->
+        <div class="position-relative">
+            <img src="image/background.jpg" class="img-fluid w-100"
+                alt="Background Image">
+            <h1
+                class="text-light position-absolute top-50 start-50 translate-middle text-uppercase">
+                <span class="border-bottom border-5 border-light">Personal
+                    Portfolio</span>
+            </h1>
+        </div>
+
+        <!-- Info Section -->
+        <div class="container my-5">
+            <div class="row">
+
+                <!-- Personal Info -->
+                <div class="col-lg-4">
+                    <h2
+                        class="text-center text-primary border-bottom border-3 border-info">Personal
+                        Information</h2>
+                    <table class="table table-striped mt-3">
+                        <tr><th>Name</th><td>Mahfuja Sabiha Prionty</td></tr>
+                        <tr><th>Father's Name</th><td>Afser Ali</td></tr>
+                        <tr><th>Mother's Name</th><td>Khadijatul Mowla
+                                Sonali</td></tr>
+                    </table>
+                </div>
+
+                <!-- Education -->
+                <div class="col-lg-8">
+                    <h2
+                        class="text-center text-primary border-bottom border-3 border-info">Educational
+                        Information</h2>
+                    <table class="table table-striped mt-3">
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institute</th>
+                            <th>Year</th>
+                            <th>Subject</th>
+                            <th>GPA</th>
+                        </tr>
+                        <tr><td>SSC</td><td>West End High
+                                School</td><td>2020</td><td>Science</td><td>4.50</td></tr>
+                        <tr><td>HSC</td><td>Cambrian School And
+                                College</td><td>2022</td><td>Science</td><td>4.33</td></tr>
+                        <tr><td>BSC</td><td>East West
+                                University</td><td>2028</td><td>CSE</td><td>3.50</td></tr>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Skills -->
+        <h2 class="text-center text-primary">Special Skill Information</h2>
+        <div class="container my-4">
+            <div class="progress mb-3"><div class="progress-bar bg-success"
+                    style="width:95%">HTML 95%</div></div>
+            <div class="progress mb-3"><div class="progress-bar bg-info"
+                    style="width:80%">CSS 80%</div></div>
+            <div class="progress mb-3"><div class="progress-bar bg-warning"
+                    style="width:70%">Bootstrap 70%</div></div>
+            <div class="progress mb-3"><div class="progress-bar bg-danger"
+                    style="width:45%">JavaScript 45%</div></div>
+        </div>
+
+        <!-- Training -->
+        <h2 class="text-center text-primary">Training Certificates 📜</h2>
+
+        <div class="container">
+            <div class="row">
+
+                <!-- Card 1 -->
+                <div class="col-md-3">
+                    <div class="card p-2">
+                        <p>Web Development</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#modal1">View</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+                    <div class="card p-2">
+                        <p>Full Stack Developer</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#modal2">View</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+                    <div class="card p-2">
+                        <p>Graphics Design</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#modal3">View</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+                    <div class="card p-2">
+                        <p>Responsive Design</p>
+                        <button class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#modal4">View</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <div class="modal fade" id="modal1"><div class="modal-dialog"><div
+                    class="modal-content">
+                    <div class="modal-body text-center"><img
+                            src="image/certificate.jpg" class="img-fluid"></div>
+                </div></div></div>
+
+        <div class="modal fade" id="modal2"><div class="modal-dialog"><div
+                    class="modal-content">
+                    <div class="modal-body text-center"><img
+                            src="image/certificate.jpg" class="img-fluid"></div>
+                </div></div></div>
+
+        <div class="modal fade" id="modal3"><div class="modal-dialog"><div
+                    class="modal-content">
+                    <div class="modal-body text-center"><img
+                            src="image/certificate.jpg" class="img-fluid"></div>
+                </div></div></div>
+
+        <div class="modal fade" id="modal4"><div class="modal-dialog"><div
+                    class="modal-content">
+                    <div class="modal-body text-center"><img
+                            src="image/certificate.jpg" class="img-fluid"></div>
+                </div></div></div>
+
+        <!-- Footer -->
+        <footer class="bg-primary text-center text-white mt-5 p-3">
+            © Copyright Restricted!!
+        </footer>
+
+        <!-- Bootstrap JS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>
